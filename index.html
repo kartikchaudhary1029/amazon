@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>amazon.clone | Online Shopping</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="navbar">
+  <div class="nav-row">
+
+    <!-- Logo -->
+    <a href="#" class="nav-logo">
+      <span class="logo-main">amazon</span><span class="logo-dot">.clone</span>
+      <span class="logo-smile">⌣</span>
+    </a>
+
+    <!-- Deliver to -->
+    <div class="nav-block deliver">
+      <span class="nav-line1">Deliver to</span>
+      <span class="nav-line2">📍 Ghaziābād 201001</span>
+    </div>
+
+    <!-- Search -->
+    <form class="search-bar" id="searchForm">
+      <select class="search-select" aria-label="Search category">
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home &amp; Kitchen</option>
+        <option>Books</option>
+        <option>Beauty</option>
+        <option>Toys</option>
+      </select>
+      <input type="text" id="searchInput" class="search-input" placeholder="Search amazon.clone" />
+      <button type="submit" class="search-btn" aria-label="Search">🔍</button>
+    </form>
+
+    <!-- Language -->
+    <div class="nav-block lang">
+      <span class="flag">🇮🇳</span><span class="nav-line2">EN ▾</span>
+    </div>
+
+    <!-- Account -->
+    <div class="nav-block account" id="accountBlock">
+      <span class="nav-line1">Hello, sign in</span>
+      <span class="nav-line2">Account &amp; Lists ▾</span>
+      <div class="dropdown" id="accountDropdown">
+        <button class="dropdown-signin">Sign in</button>
+        <p class="dropdown-new">New customer? <a href="#">Start here.</a></p>
+        <hr />
+        <div class="dropdown-cols">
+          <ul>
+            <li><strong>Your Lists</strong></li>
+            <li>Create a List</li>
+            <li>Wish List from Any Website</li>
+          </ul>
+          <ul>
+            <li><strong>Your Account</strong></li>
+            <li>Orders</li>
+            <li>Login &amp; Security</li>
+            <li>Prime Membership</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Orders -->
+    <div class="nav-block orders">
+      <span class="nav-line1">Returns</span>
+      <span class="nav-line2">&amp; Orders</span>
+    </div>
+
+    <!-- Cart -->
+    <a href="#" class="nav-block cart" id="cartBlock">
+      <span class="cart-icon">🛒<span class="cart-count" id="cartCount">0</span></span>
+      <span class="nav-line2 cart-label">Cart</span>
+    </a>
+  </div>
+
+  <!-- Secondary nav -->
+  <nav class="subnav" id="subnav">
+    <button class="subnav-item all-btn" id="allMenuBtn">☰ All</button>
+    <a href="#" class="subnav-item">Today's Deals</a>
+    <a href="#" class="subnav-item">Customer Service</a>
+    <a href="#" class="subnav-item">Registry</a>
+    <a href="#" class="subnav-item">Gift Cards</a>
+    <a href="#" class="subnav-item">Sell</a>
+    <a href="#" class="subnav-item hide-sm">Electronics</a>
+    <a href="#" class="subnav-item hide-sm">Fashion</a>
+    <a href="#" class="subnav-item hide-sm">Prime Video</a>
+  </nav>
+
+  <!-- Slide-out side menu -->
+  <div class="side-menu" id="sideMenu">
+    <div class="side-menu-header">
+      <span>Hello, sign in</span>
+      <button id="closeMenuBtn">✕</button>
+    </div>
+    <ul class="side-menu-list">
+      <li class="side-title">Trending</li>
+      <li>Best Sellers</li>
+      <li>New Releases</li>
+      <li>Movers &amp; Shakers</li>
+      <li class="side-title">Digital Content &amp; Devices</li>
+      <li>Prime Video</li>
+      <li>Echo &amp; Alexa</li>
+      <li>Kindle E-readers</li>
+      <li class="side-title">Shop By Category</li>
+      <li>Electronics</li>
+      <li>Fashion</li>
+      <li>Home &amp; Kitchen</li>
+      <li>Beauty &amp; Personal Care</li>
+      <li>Books</li>
+      <li>Toys &amp; Games</li>
+    </ul>
+  </div>
+  <div class="overlay" id="overlay"></div>
+</header>
+
+<!-- ===================== HERO CAROUSEL ===================== -->
+<section class="hero">
+  <div class="carousel" id="carousel">
+    <div class="slide active">
+      <img src="https://loremflickr.com/1500/500/sale,shopping" alt="Big Summer Sale" />
+    </div>
+    <div class="slide">
+      <img src="https://loremflickr.com/1500/500/electronics,gadgets" alt="Electronics Deals" />
+    </div>
+    <div class="slide">
+      <img src="https://loremflickr.com/1500/500/fashion,clothing" alt="Fashion Deals" />
+    </div>
+  </div>
+  <button class="carousel-btn prev" id="prevBtn">&#10094;</button>
+  <button class="carousel-btn next" id="nextBtn">&#10095;</button>
+  <div class="dots" id="dots"></div>
+</section>
+
+<!-- ===================== MAIN CONTENT ===================== -->
+<main class="content">
+  <div class="card-grid">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <h2>Electronics &amp; gadgets</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/smartphone" alt="Smartphones" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/laptop" alt="Laptops" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/headphones" alt="Headphones" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/camera" alt="Cameras" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <h2>Fashion for you</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/shoes" alt="Shoes" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/handbag" alt="Bags" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/sunglasses" alt="Sunglasses" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/wristwatch" alt="Watches" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <h2>Home &amp; Kitchen must-haves</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/sofa" alt="Furniture" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/blender" alt="Appliances" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/cookware" alt="Cookware" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/lamp" alt="Lighting" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 4: sign in prompt -->
+    <div class="card signin-card">
+      <h2>Sign in for the best experience</h2>
+      <button class="signin-btn">Sign in securely</button>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+      <h2>Beauty &amp; personal care</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/skincare" alt="Skincare" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/makeup" alt="Makeup" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/perfume" alt="Perfume" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/haircare" alt="Haircare" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+      <h2>Books &amp; stationery</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/books" alt="Books" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/notebook" alt="Notebooks" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/pen" alt="Pens" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/bookshelf" alt="Bookshelves" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card">
+      <h2>Toys &amp; games</h2>
+      <div class="card-imgs">
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/toys" alt="Toys" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/boardgame" alt="Board Games" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/puzzle" alt="Puzzles" /></a>
+        <a href="#" class="add-cart-img"><img src="https://loremflickr.com/200/200/lego" alt="Building Blocks" /></a>
+      </div>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- Card 8: wide banner -->
+    <div class="card wide-card">
+      <h2>Grocery &amp; everyday essentials, delivered fast</h2>
+      <img src="https://loremflickr.com/900/300/grocery,supermarket" alt="Grocery essentials" />
+      <a href="#" class="see-more">Shop now</a>
+    </div>
+
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<button class="back-to-top" id="backToTop">Back to top</button>
+
+<footer class="footer">
+  <div class="footer-cols">
+    <div class="footer-col">
+      <h3>Get to Know Us</h3>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Press Releases</a>
+      <a href="#">Sustainability</a>
+    </div>
+    <div class="footer-col">
+      <h3>Connect with Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+    <div class="footer-col">
+      <h3>Make Money with Us</h3>
+      <a href="#">Sell on amazon.clone</a>
+      <a href="#">Become an Affiliate</a>
+      <a href="#">Advertise Your Products</a>
+    </div>
+    <div class="footer-col">
+      <h3>Let Us Help You</h3>
+      <a href="#">Your Account</a>
+      <a href="#">Returns Centre</a>
+      <a href="#">100% Purchase Protection</a>
+      <a href="#">Help</a>
+    </div>
+  </div>
+  <hr class="footer-divider" />
+  <div class="footer-logo">amazon<span class="logo-dot">.clone</span></div>
+  <p class="footer-copy">
+    Student project for educational purposes only — not affiliated with Amazon.com, Inc.<br />
+    &copy; 2026 amazon.clone, a Web Development Major Project.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
